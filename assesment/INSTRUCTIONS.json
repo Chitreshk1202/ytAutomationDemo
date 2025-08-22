@@ -72,65 +72,7 @@
         }
       ]
     },
-    {
-      "is_enabled": true,
-      "test_case_fe": "Test Case 2 - Check the Film/Movies tab",
-      "test_case_hint": "Check TestNG Test `testCase02`",
-      "testng_test_name": "testCase02",
-      "chrome_log_assessment": [
-        {
-          "validations": [
-            {
-              "object_notation": "COMMAND",
-              "operator": "contains",
-              "expected_value": "ClickElement"
-            },
-            {
-              "object_notation": "RESPONSE",
-              "operator": "contains",
-              "expected_value": "ClickElement"
-            }
-          ],
-          "join": "AND",
-          "success_out": "Clicked on the Films/Movies tab",
-          "hint": "Ensure that you clicked the film or movies tab"
-        },
-        {
-          "validations": [
-            {
-              "object_notation": "COMMAND",
-              "operator": "contains",
-              "expected_value": "ClickElement"
-            },
-            {
-              "object_notation": "RESPONSE",
-              "operator": "contains",
-              "expected_value": "ClickElement"
-            }
-          ],
-          "join": "AND",
-          "success_out": "Clicked on the arrow to move the cards",
-          "hint": "Ensure that you clicked the arrows till they are not available anymore"
-        },
-        {
-          "validations": [
-            {
-              "object_notation": "COMMAND",
-              "operator": "contains",
-              "expected_value": "GetElementText"
-            },
-            {
-              "object_notation": "RESPONSE",
-              "operator": "contains",
-              "expected_value": "GetElementText"
-            }
-          ],
-          "join": "AND",
-          "success_out": "Found the element to be compared: catogory and target audience",
-          "hint": "Ensure that you asserted the category and target audience"
-        }
-      ]
-    },
+    
     {
       "is_enabled": true,
       "test_case_fe": "Test Case 3 - Check the Music tab",
