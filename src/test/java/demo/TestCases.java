@@ -108,10 +108,11 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
                 SoftAssert sAssert = new SoftAssert();
                 Wrappers.ClickPress(driver.findElement(By.xpath("//a[@title='News']")), driver);
                 sAssert.assertTrue(Wrappers.checkCurrentUrl(driver,"UCYfdidRxbB8Qhf0Nx7ioOYw"),"Navigation failed to News page");
-               
+               //waiting for news page loading
                 Wrappers.waitforLoad(
                                 "//span[text()='Latest news posts']",
                                 driver);
+                //printing news title                                
                 Wrappers.printTitles(
                                 "//span[text()='Latest news posts']/ancestor::div[@id='rich-shelf-header-container']/following-sibling::div[@id='contents-container']//ytd-rich-item-renderer[not(@hidden)]",
                                 driver);
