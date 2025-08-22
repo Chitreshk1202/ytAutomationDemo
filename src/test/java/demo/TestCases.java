@@ -57,7 +57,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
                 //checking Navigation to Movies page
                 Wrappers.waitforLoad("//span[text()='Movies']", driver);
                 sAssert.assertTrue(driver.findElement(By.xpath("//span[text()='Movies']")).isDisplayed(),"Navigation failed to Movies page");
-
+                sAssert.assertTrue(Wrappers.checkCurrentUrl(driver,"ogUCKAU%3D")," Incorrect URL for Movies page");
                 //right arrow for top selling
 
                 while (driver.findElement(By.xpath("//div[@id='right-arrow']/ytd-button-renderer")).isDisplayed()) {
